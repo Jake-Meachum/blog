@@ -1135,13 +1135,14 @@ comment_barrage_config:
 
 # 左下角音乐配置项
 # https://github.com/metowolf/MetingJS
+# 歌单由 CDN.meting_api 指向的静态文件 /meting.json 提供（自定义歌曲列表）
 nav_music:
   enable: true
   console_widescreen_music: false # 宽屏状态控制台显示音乐而不是标签 enable为true 控制台依然会显示
-  id: 8152976493
-  server: netease
+  id: 1
+  server: kugou
   volume: 0.7 # 默认音量
-  all_playlist: https://y.qq.com/n/ryqq/playlist/8802438608
+  all_playlist: https://www.kugou.com/
 
 # 路径为 /music 的音乐页面默认加载的歌单 1. nav_music 2. custom
 music_page_default: nav_music
@@ -1320,6 +1321,7 @@ CDN:
     # aplayer_js:
     # meting_js:
     # meting_api:
+    meting_api: /meting.json # 自托管静态歌单（Meting 格式），源文件位于 source/meting.json
     # prismjs_js:
     # prismjs_lineNumber_js:
     # prismjs_autoloader:
