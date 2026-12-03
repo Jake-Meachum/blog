@@ -5,5 +5,12 @@
     "url": "https://api.i-meto.com/meting/api?server=netease&type=url&id=1332095679&auth=b9c5c6894cf98d1bef029ee42b0aa66c902416a1",
     "cover": "https://p2.music.126.net/B05K30t2rvj-MA2D6klD3A==/109951163713868110.jpg",
     "lrc": ""
+  },
+  {
+    "name": "Moonlight",
+    "artist": "XXXTentacion",
+    "url": "/audio/moonlight-xxx.mp3",
+    "cover": "/img/moonlight-cover.jpg",
+    "lrc": ""
   }
 ]
