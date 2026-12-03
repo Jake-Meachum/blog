@@ -139,7 +139,7 @@ favicon: /favicon.ico
 
 # Avatar (头像)
 avatar:
-  img: /img/avatar.jpg?v=20261204
+  img: /img/avatar.jpg?v=20261204b
   effect: false
 
 # Disable all banner image
