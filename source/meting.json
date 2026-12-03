@@ -12,5 +12,12 @@
     "url": "/audio/moonlight-xxx.mp3",
     "cover": "/img/moonlight-cover.jpg",
     "lrc": ""
+  },
+  {
+    "name": "Billie Jean",
+    "artist": "Michael Jackson",
+    "url": "/audio/billie-jean.mp3",
+    "cover": "/img/billie-jean-cover.jpg",
+    "lrc": ""
   }
 ]
